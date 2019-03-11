@@ -1,0 +1,1 @@
+NeqSim can be integrated into Jupyter nitebooks. See the [Jupyter examples](https://github.com/equinor/neqsimpython/tree/master/jupyter).
