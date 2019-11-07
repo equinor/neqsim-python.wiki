@@ -4,7 +4,11 @@ See examples of how to use NeqSim in Python in the example scripts available fro
 More information is available in the [NeqSim Java Wiki](https://github.com/equinor/neqsimsource/wiki).
 
 ### Initial setup
-The NeqSim Python package is downloaded by cloning the library to your local computer (alternatively fork it to your private reprository). The following commands are dependent on a local installation of [GIT](https://git-scm.com/). 
+The latest public release of NeqSim can be installed using the pip command:
+
+pip install neqsim
+
+The lates release of NeqSim under developement is downloaded by cloning the library to your local computer (alternatively fork it to your private reprository). The following commands are dependent on a local installation of [GIT](https://git-scm.com/). 
 
 ```bash
 git clone https://github.com/equinor/neqsimpython.git
