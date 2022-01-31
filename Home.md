@@ -1,7 +1,7 @@
 ### NeqSim Python Wiki
 See examples of how to use NeqSim in Python in the example scripts available from the right menu.
 
-More information is available in the [NeqSim Java Wiki](https://github.com/equinor/neqsimsource/wiki).
+More information is available in the [NeqSim Java Wiki](https://github.com/equinor/neqsimsource/wiki). Also see the examples in [Introduction to Gas Processing usin NeqSim in Colab](https://colab.research.google.com/github/EvenSol/NeqSim-Colab/blob/master/notebooks/examples_of_NeqSim_in_Colab.ipynb).
 
 ### Initial setup
 The latest public release of NeqSim can be installed using the pip command:
