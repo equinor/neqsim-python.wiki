@@ -1,3 +1,7 @@
+### Use of NeqSimPython
+
+* https://colab.research.google.com/github/EvenSol/NeqSim-Colab/blob/master/notebooks/examples_of_NeqSim_in_Colab.ipynb
+
 ### Initial setup
 The latest public release of NeqSim can be installed using the pip command:
 
