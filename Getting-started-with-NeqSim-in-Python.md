@@ -1,6 +1,6 @@
 ### How to use NeqSim in Python
 
-* [Python example notebooks](https://colab.research.google.com/github/EvenSol/NeqSim-Colab/blob/master/notebooks/examples_of_NeqSim_in_Colab.ipynb)
+* [Python example notebooks](https://github.com/EvenSol/NeqSim-Colab/blob/master/notebooks/examples_of_NeqSim_in_Colab.ipynb)
 * [Python examples](https://github.com/equinor/neqsimpython/tree/master/examples)
 
 ### Initial setup
