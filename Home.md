@@ -17,7 +17,7 @@ git clone https://github.com/equinor/neqsimpython.git
 cd neqsimpython
 pip install .
 ```
-Java version 11 or higher ([Java JDK](https://adoptium.net/)) needs to be installed.
+Java version 8 or higher ([Java JDK](https://adoptium.net/)) needs to be installed.
 
 
 More information is available in the [NeqSim Java Wiki](https://github.com/equinor/neqsimsource/wiki).
