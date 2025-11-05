@@ -18,6 +18,6 @@ cd neqsimpython
 pip install .
 ```
 
-A Java Runtime Environment needs to be installed on the computer. Java can be downloaded from [this web page](https://www.graalvm.org/).
+A Java Runtime Environment needs to be installed on the computer. Java can be downloaded from [this web page](https://adoptium.net/) or [this web page](https://www.graalvm.org/).
 
 More information is available in the [NeqSim Java Wiki](https://github.com/equinor/neqsimsource/wiki).
